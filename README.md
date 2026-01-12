@@ -1,2 +1,7 @@
 # task-management-web
-a task management web application
+A  web application to manage tasks.
+
+## Features
+- Create tasks
+- Update tasks
+- Delete tasks
